@@ -1,90 +1,67 @@
-# C698 Apply Scrum Methodology in Agile Environment
+# Scrum Master and Design Sprint Masterclass
 
-Hands-on Scrum methodology labs for applying Agile and Scrum practices in a team project environment. The labs cover Scrum foundations, roles, ceremonies, artifacts, backlog ordering, sprint planning, progress tracking, sprint review, retrospective, release readiness, and a capstone Scrum simulation.
+[![Course](https://img.shields.io/badge/Course-C689-12345b)](https://www.tertiarycourses.com.sg/scrum-master-and-design-sprint-masterclass.html)
+[![Scrum Guide](https://img.shields.io/badge/Scrum%20Guide-2020-009ca6)](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf)
+[![Activities](https://img.shields.io/badge/activities-10-7c3aed)](activities/)
 
-## Course Information
+Public learner resources for the two-day course **Scrum Master and Design Sprint Masterclass**, developed by Tertiary Infotech Academy Pte. Ltd.
 
-- **Course Code:** C698
-- **Course Title:** Apply Scrum Methodology in Agile Environment
-- **Duration:** 2 days / 15 hours
-- **Level:** Beginner
-- **Course Registration:** [Apply Scrum Methodology in Agile Environment](https://www.tertiarycourses.com.sg/apply-scrum-methodology-in-agile-environment.html)
-- **Reference:** [SCRUMstudy](https://www.scrumstudy.com/)
+**[Register for this course](https://www.tertiarycourses.com.sg/scrum-master-and-design-sprint-masterclass.html)**
 
-## Labs by Course Topic
+| | |
+|---|---|
+| Course code | C689 |
+| Duration | 2 days, 15 instructional hours (9:30am – 5:30pm) |
+| Activities | 10 self-contained packs |
 
-The labs are divided according to the course topic areas and SCRUMstudy/SBOK Scrum concepts.
+## What is included
 
-### Topic 1: Scrum Foundations
+- A 140-slide, concept-led trainer deck in PowerPoint and PDF
+- A detailed Learner Guide with activity procedures and evidence requirements
+- A two-day Lesson Plan aligned to the five learning outcomes
+- Ten self-contained activity packs with PDF guidance, Excel worksheets, checklists, scenarios, and mock data
+- Editable native charts for burndown, burnup, and cycle-time interpretation
 
-| Lab | Title | Focus Area |
-| --- | --- | --- |
-| 01 | [Agile and Scrum Foundations](labs/lab-01-agile-scrum-foundations.md) | Agile overview, Scrum values, empirical process control |
-| 02 | [Scrum Framework and Principles](labs/lab-02-scrum-framework-principles.md) | Scrum flow, principles, time-boxing, iterative delivery |
+## Learning outcomes
 
-### Topic 2: Scrum Roles
+Learners will be able to:
 
-| Lab | Title | Focus Area |
-| --- | --- | --- |
-| 03 | [Scrum Roles and Team Working Agreement](labs/lab-03-scrum-roles-team-working-agreement.md) | Scrum Master, Product Owner, Development Team, team norms |
-| 04 | [Product Vision and Stakeholder Alignment](labs/lab-04-product-vision-stakeholder-alignment.md) | Product Owner responsibilities, stakeholder needs, value |
+1. Implement Agile Scrum practices to analyse business requirements.
+2. Manage Scrum role responsibilities in accordance with organisational policies.
+3. Measure and experiment through Scrum events and change-management methods.
+4. Organise and assess work using Scrum project-management practices.
+5. Share information using Scrum artefacts and information radiators.
 
-### Topic 3: Agile and Scrum Meetings
-
-| Lab | Title | Focus Area |
-| --- | --- | --- |
-| 05 | [Product Backlog and User Stories](labs/lab-05-product-backlog-user-stories.md) | Product backlog, backlog ordering, user stories |
-| 06 | [Sprint Planning and Estimation](labs/lab-06-sprint-planning-estimation.md) | Sprint goal, capacity, estimation, Sprint backlog |
-| 07 | [Daily Scrum and Impediment Management](labs/lab-07-daily-scrum-impediment-management.md) | Daily Scrum, blockers, collaboration, inspection |
-
-### Topic 4: Scrum and Agile Project Management
-
-| Lab | Title | Focus Area |
-| --- | --- | --- |
-| 08 | [Tracking Progress with Burn Charts](labs/lab-08-tracking-progress-burn-charts.md) | Burn-down charts, burn-up charts, progress reporting |
-
-### Topic 5: Scrum Artifacts and Continuous Improvement
-
-| Lab | Title | Focus Area |
-| --- | --- | --- |
-| 09 | [Sprint Review and Sprint Retrospective](labs/lab-09-sprint-review-retrospective.md) | Product increment, review feedback, retrospective actions |
-| 10 | [Capstone Scrum Simulation and Practice Review](labs/lab-10-capstone-scrum-simulation-practice-review.md) | End-to-end Scrum simulation and readiness review |
-
-## Learner Guide
-
-Start with the detailed step-by-step guide:
-
-[LG-Apply-Scrum-Methodology-in-Agile-Environment.md](LG-Apply-Scrum-Methodology-in-Agile-Environment.md)
-
-## Repository Structure
+## Repository structure
 
 ```text
 .
-|-- README.md
-|-- LG-Apply-Scrum-Methodology-in-Agile-Environment.md
-`-- labs/
-    |-- README.md
-    |-- tools.md
-    |-- lab-01-agile-scrum-foundations.md
-    |-- lab-02-scrum-framework-principles.md
-    |-- lab-03-scrum-roles-team-working-agreement.md
-    |-- lab-04-product-vision-stakeholder-alignment.md
-    |-- lab-05-product-backlog-user-stories.md
-    |-- lab-06-sprint-planning-estimation.md
-    |-- lab-07-daily-scrum-impediment-management.md
-    |-- lab-08-tracking-progress-burn-charts.md
-    |-- lab-09-sprint-review-retrospective.md
-    `-- lab-10-capstone-scrum-simulation-practice-review.md
+├── courseware/                 # PPTX/PDF deck, Learner Guide, Lesson Plan
+├── activities/                 # Ten independent learner activity packs
+└── LG-Scrum-Master-and-Design-Sprint-Masterclass.md   # Learner Guide (Markdown mirror)
 ```
 
-## Learning Outcomes
+## Activities
 
-After completing the labs, learners will be able to:
+| # | Activity | Primary evidence |
+|---|---|---|
+| 01 | Diagnose Scrum Foundations at HarborHealth | Framework diagnosis and feedback loop |
+| 02 | Create Accountabilities and Working Agreements | Accountability map and team agreement |
+| 03 | Coach a Team Through an Impediment | Impediment map and coaching plan |
+| 04 | Facilitate Sprint Planning and a Sprint Goal | Sprint Goal and forecast |
+| 05 | Redesign the Daily Scrum Around Flow | Flow-focused facilitation canvas |
+| 06 | Turn a Sprint Review into Stakeholder Collaboration | Review agenda and stakeholder map |
+| 07 | Interpret Burn Charts and Flow Metrics | Metric interpretation sheet and charts |
+| 08 | Run an Evidence-Based Retrospective | Retrospective evidence board and experiment |
+| 09 | Order a Product Backlog with Customer Evidence | Ordered Product Backlog and rationale |
+| 10 | Capstone Scrum Master Facilitation Plan | Integrated facilitation and improvement plan |
 
-- Explain Scrum foundations and how Scrum differs from traditional project management.
-- Identify Scrum roles, responsibilities, and collaboration expectations.
-- Create a product vision, user stories, acceptance criteria, and ordered backlog.
-- Run Sprint Planning, Daily Scrum, Sprint Review, and Sprint Retrospective activities.
-- Track Sprint progress using burn-down and burn-up charts.
-- Define product increments and Definition of Done.
-- Apply Scrum practices in a realistic team simulation.
+Every folder can be used independently. Start with its `README.pdf`, open the scenario and checklist, then complete the Excel worksheet. The browser-based [Scrum activity tool](https://alfredang.github.io/scrum/) supports the exercises.
+
+## Source basis
+
+The course uses the official [Scrum Guide 2020](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf) as its framework authority and draws practical perspectives from Scrum.org, Scrum Alliance, Scaled Agile, Atlassian, Asana, Coursera, and TechTarget.
+
+## Developed by
+
+[Tertiary Infotech Academy Pte. Ltd.](https://www.tertiarycourses.com.sg/)
